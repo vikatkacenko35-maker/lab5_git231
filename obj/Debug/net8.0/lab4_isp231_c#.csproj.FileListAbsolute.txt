@@ -1,0 +1,14 @@
+C:\Users\Student_05\source\repos\lab4_isp231_c#\obj\Debug\net8.0\lab4_isp231_c#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student_05\source\repos\lab4_isp231_c#\obj\Debug\net8.0\lab4_isp231_c#.AssemblyInfoInputs.cache
+C:\Users\Student_05\source\repos\lab4_isp231_c#\obj\Debug\net8.0\lab4_isp231_c#.AssemblyInfo.cs
+C:\Users\Student_05\source\repos\lab4_isp231_c#\obj\Debug\net8.0\lab4_isp231_c#.csproj.CoreCompileInputs.cache
+C:\Users\Student_05\source\repos\lab4_isp231_c#\bin\Debug\net8.0\lab4_isp231_c#.exe
+C:\Users\Student_05\source\repos\lab4_isp231_c#\bin\Debug\net8.0\lab4_isp231_c#.deps.json
+C:\Users\Student_05\source\repos\lab4_isp231_c#\bin\Debug\net8.0\lab4_isp231_c#.runtimeconfig.json
+C:\Users\Student_05\source\repos\lab4_isp231_c#\bin\Debug\net8.0\lab4_isp231_c#.dll
+C:\Users\Student_05\source\repos\lab4_isp231_c#\bin\Debug\net8.0\lab4_isp231_c#.pdb
+C:\Users\Student_05\source\repos\lab4_isp231_c#\obj\Debug\net8.0\lab4_isp231_c#.dll
+C:\Users\Student_05\source\repos\lab4_isp231_c#\obj\Debug\net8.0\refint\lab4_isp231_c#.dll
+C:\Users\Student_05\source\repos\lab4_isp231_c#\obj\Debug\net8.0\lab4_isp231_c#.pdb
+C:\Users\Student_05\source\repos\lab4_isp231_c#\obj\Debug\net8.0\lab4_isp231_c#.genruntimeconfig.cache
+C:\Users\Student_05\source\repos\lab4_isp231_c#\obj\Debug\net8.0\ref\lab4_isp231_c#.dll
